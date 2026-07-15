@@ -1,0 +1,40 @@
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a class="brand" href="{{ROOT}}/index.html" aria-label="AETONET home">
+      <span class="brand-logo-wrapper">
+  <!-- Logo visible when the page is at the top -->
+  <img
+    class="brand-logo brand-logo-top"
+    src="{{ROOT}}/assets/images/logo-dark.png"
+    alt="AETONET"
+  >
+
+  <!-- Logo visible after the page is scrolled -->
+  <img
+    class="brand-logo brand-logo-scrolled"
+    src="{{ROOT}}/assets/images/logo-light.png"
+    alt=""
+    aria-hidden="true"
+  >
+</span>
+      <span class="brand-text">
+        <small>Software &amp; Digital Growth</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" type="button"
+      aria-controls="primaryNavigation" aria-expanded="false"
+      aria-label="Open navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="primary-navigation" id="primaryNavigation" aria-label="Primary navigation">
+      <a data-nav="home" href="{{ROOT}}/index.html">Home</a>
+      <a data-nav="about" href="{{ROOT}}/about.html">About</a>
+      <a data-nav="services" href="{{ROOT}}/services.html">Services</a>
+      <a data-nav="blog" href="{{ROOT}}/blog/index.html">Insights</a>
+      <a data-nav="contact" class="nav-button" href="{{ROOT}}/contact.html">Start a Project</a>
+    </nav>
+  </div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+</header>

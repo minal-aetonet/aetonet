@@ -1,0 +1,48 @@
+/* Shared reveal, floating and pulse animations. */
+.reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.75s, transform 0.75s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.reveal.is-visible {
+    opacity: 1;
+    transform: none;
+}
+.reveal[data-delay="1"] {
+    transition-delay: 0.08s;
+}
+.reveal[data-delay="2"] {
+    transition-delay: 0.16s;
+}
+.reveal[data-delay="3"] {
+    transition-delay: 0.24s;
+}
+.reveal[data-delay="4"] {
+    transition-delay: 0.32s;
+}
+.float-animation {
+    animation: floatingElement 6s ease-in-out infinite;
+}
+.pulse-animation {
+    animation: pulseRing 3s ease-out infinite;
+}
+@keyframes floatingElement {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-14px);
+    }
+}
+@keyframes pulseRing {
+    0% {
+        box-shadow: 0 0 0 0 rgb(var(--primary-rgb) / 0.25);
+    }
+    70% {
+        box-shadow: 0 0 0 18px rgb(var(--primary-rgb) / 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgb(var(--primary-rgb) / 0);
+    }
+}

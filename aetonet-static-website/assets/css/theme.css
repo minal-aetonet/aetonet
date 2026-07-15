@@ -1,0 +1,103 @@
+/* =========================================================
+   AETONET PARENT THEME / COLOR CONTROL FILE
+   ---------------------------------------------------------
+   Change the values in this file to recolor the whole website.
+   All global, component and page CSS files inherit these variables.
+
+   Brand reference palette from the supplied AETONET logo:
+   Dark charcoal : #373644
+   Warm white    : #FAF6F3
+   Coral         : #F15E39
+   Light coral   : #F58759
+   Neutral gray  : #606060
+   ========================================================= */
+
+:root {
+  /* ==================== MAIN BRAND COLORS ==================== */
+  --brand-dark: #faf6f3;
+  --brand-dark-soft: #41404f;
+  --brand-dark-deep: #2d2c37;
+  --brand-coral: #f15e39;
+  --brand-coral-light: #f58759;
+  --brand-cream: #373644;
+  --brand-gray: #606060;
+
+  /* RGB versions used for transparent colors and gradients. */
+  --bg-rgb: 55 54 68;
+  --bg-soft-rgb: 65 64 79;
+  --primary-rgb: 241 94 57;
+  --secondary-rgb: 245 135 89;
+  --accent-rgb: 250 246 243;
+  --highlight-rgb: 255 179 143;
+  --danger-rgb: 255 93 91;
+  --success-rgb: 65 186 148;
+  --white-rgb: 255 255 255;
+  --black-rgb: 0 0 0;
+
+  /* ==================== SEMANTIC WEBSITE COLORS ==================== */
+  --bg: var(--brand-dark);
+  --bg-soft: var(--brand-dark-soft);
+  --surface: rgb(var(--white-rgb) / 0.055);
+  --surface-strong: #4a4958;
+  --line: rgb(var(--bg-soft-rgb) / 0.13);
+
+  --text: var(--brand-cream);
+  --text-soft: #ffffff;
+  --text-faint: #aaa6ad;
+  --muted: #575757;
+
+  /* Existing semantic aliases retained for all page CSS files. */
+  --teal: var(--brand-coral);
+  --cyan: var(--brand-coral-light);
+  --violet: var(--brand-cream);
+  --amber: #ffb38f;
+  --danger: #ff5d5b;
+
+  --button-text: #2d2c37;
+  --footer-bg: #292833;
+  --success-text: #d9fff1;
+  --danger-text: #ffe3df;
+
+  /* Decorative illustration backgrounds. */
+  --art-bg-1: #474654;
+  --art-bg-2: #33323f;
+  --art-bg-3: #3c3b49;
+
+  /* ==================== GRADIENTS ==================== */
+  --gradient-brand: linear-gradient(
+    110deg,
+    var(--brand-coral),
+    var(--brand-coral-light)
+  );
+
+  --gradient-text: linear-gradient(
+    105deg,
+    var(--brand-coral),
+    var(--brand-coral-light) 52%,
+    var(--brand-cream)
+  );
+
+  --gradient-surface: linear-gradient(
+    145deg,
+    rgb(var(--white-rgb) / 0.07),
+    rgb(var(--white-rgb) / 0.025)
+  );
+
+  /* ==================== SHADOWS ==================== */
+  --shadow: 0 28px 80px rgb(var(--black-rgb) / 0.30);
+  --shadow-primary: 0 16px 35px rgb(var(--primary-rgb) / 0.24);
+
+  /* ==================== SHAPE / LAYOUT TOKENS ==================== */
+  --r-sm: 14px;
+  --r-md: 22px;
+  --r-lg: 34px;
+  --container: min(1180px, calc(100% - 40px));
+  --font: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+/* Mobile container width remains controlled from the same parent file. */
+@media (max-width: 620px) {
+  :root {
+    --container: min(100% - 24px, 1180px);
+  }
+}

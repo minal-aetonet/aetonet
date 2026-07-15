@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact AETONET to discuss a website, software platform, mobile application, business system, marketing, SEO, or support requirement.">
+  <meta name="theme-color" content="#07111f">
+  <title>Contact AETONET | Discuss Your Digital Project</title>
+  <link rel="icon" href="./assets/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/css/theme.css">
+    <link rel="stylesheet" href="./assets/css/main.css">
+  <link rel="stylesheet" href="./assets/css/animations.css">
+  <link rel="stylesheet" href="./assets/css/components/header.css">
+  <link rel="stylesheet" href="./assets/css/components/footer.css">
+  <link rel="stylesheet" href="./assets/css/pages/contact.css">
+  <link rel="stylesheet" href="./assets/css/forms.css">
+
+</head>
+<body data-page="contact" data-root=".">
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+  <div data-header-component></div>
+
+  <main id="mainContent">
+    <!-- ==================== CONTACT HERO ==================== -->
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow reveal">Contact AETONET</p>
+        <h1 class="page-title reveal" data-delay="1">
+          Tell us what you need to <span class="gradient-text">build, improve, or grow.</span>
+        </h1>
+        <p class="lead reveal" data-delay="2">
+          Share the business goal, current challenge, timeline, and existing materials.
+          We will review the request and recommend the most practical next step.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT INFORMATION + FORM ==================== -->
+    <section class="section">
+      <div class="container contact-layout">
+        <aside class="contact-intro reveal">
+          <p class="eyebrow">Start the conversation</p>
+          <h2 class="section-title">A useful first discussion starts with context.</h2>
+          <p>You do not need a perfect technical specification. Describe the outcome, intended users, and problem you want to solve.</p>
+
+          <div class="contact-options">
+            <article class="card contact-option"><div class="icon-box">@</div><div><strong>Email</strong><span>hello@aetonet.com</span></div></article>
+            <article class="card contact-option"><div class="icon-box">⌖</div><div><strong>Location</strong><span>Nepal — serving local and international clients</span></div></article>
+            <article class="card contact-option"><div class="icon-box">↗</div><div><strong>Project discussion</strong><span>Web, software, mobile, systems, marketing, SEO, and support</span></div></article>
+          </div>
+
+          <article class="card contact-expectation">
+            <h3>What happens next?</h3>
+            <ul>
+              <li>We review the project information.</li>
+              <li>We identify the most important unanswered questions.</li>
+              <li>We recommend a consultation, assessment, or discovery step.</li>
+              <li>We prepare a proposal when the requirement is clear enough.</li>
+            </ul>
+          </article>
+        </aside>
+
+        <!-- Replace YOUR_FORM_ID with the real Formspree endpoint ID. -->
+        <form class="contact-form reveal" id="projectInquiryForm"
+          action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name *</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+              <p class="field-error" id="nameError"></p>
+            </div>
+            <div class="form-group">
+              <label for="email">Work email *</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+              <p class="field-error" id="emailError"></p>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="company">Company / organization</label>
+              <input id="company" name="company" type="text" autocomplete="organization">
+              <p class="field-error" id="companyError"></p>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone / WhatsApp</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel">
+              <p class="field-error" id="phoneError"></p>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="service">Service interest *</label>
+            <select id="service" name="service" required>
+              <option value="">Choose a service</option>
+              <option>Website Design &amp; Development</option>
+              <option>Custom Web Application</option>
+              <option>Mobile Application</option>
+              <option>Business System &amp; Automation</option>
+              <option>Custom WordPress Development</option>
+              <option>Digital Marketing</option>
+              <option>SEO Services</option>
+              <option>Technology Consulting &amp; Support</option>
+              <option>Not sure yet</option>
+            </select>
+            <p class="field-error" id="serviceError"></p>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="budget">Estimated budget</label>
+              <select id="budget" name="budget">
+                <option value="">Choose a range</option>
+                <option>Needs discussion</option><option>Under $1,000</option>
+                <option>$1,000–$5,000</option><option>$5,000–$15,000</option><option>$15,000+</option>
+              </select>
+              <p class="field-error" id="budgetError"></p>
+            </div>
+            <div class="form-group">
+              <label for="timeline">Target timeline</label>
+              <select id="timeline" name="timeline">
+                <option value="">Choose a timeline</option>
+                <option>As soon as practical</option><option>Within 1–2 months</option>
+                <option>Within 3–6 months</option><option>Flexible / needs discussion</option>
+              </select>
+              <p class="field-error" id="timelineError"></p>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="projectSummary">Project summary *</label>
+            <textarea id="projectSummary" name="project_summary"
+              placeholder="Describe the goal, current challenge, intended users, and important features." required></textarea>
+            <p class="field-error" id="projectSummaryError"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="existingUrl">Existing website or product URL</label>
+            <input id="existingUrl" name="existing_url" type="url" placeholder="https://">
+            <p class="field-error" id="existingUrlError"></p>
+          </div>
+
+          <input type="hidden" name="_subject" value="New AETONET project inquiry">
+          <p class="form-note">By submitting this form, you agree that AETONET may use the information to review and respond to your inquiry.</p>
+          <button class="button button-primary" type="submit">Send Project Inquiry</button>
+          <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div data-footer-component></div>
+
+  <script src="./assets/js/components/components.js" defer></script>
+  <script src="./assets/js/main.js" defer></script>
+  <script src="./assets/js/form.js" defer></script>
+
+</body>
+</html>

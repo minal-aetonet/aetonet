@@ -1,0 +1,56 @@
+/* Contact page only. */
+.contact-layout {
+    display: grid;
+    grid-template-columns: 0.82fr 1.18fr;
+    gap: 54px;
+    align-items: start;
+}
+.contact-intro {
+    position: sticky;
+    top: 125px;
+}
+.contact-intro > p {
+    color: var(--muted);
+    font-size: 1.05rem;
+}
+.contact-options {
+    display: grid;
+    gap: 14px;
+    margin-top: 34px;
+}
+.contact-option {
+    display: flex;
+    gap: 16px;
+    padding: 18px;
+}
+.contact-option strong {
+    display: block;
+}
+.contact-option span {
+    display: block;
+    margin-top: 4px;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+.contact-expectation {
+    margin-top: 28px;
+    padding: 22px;
+}
+.contact-expectation h3 {
+    margin-top: 0;
+}
+.contact-expectation ul {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+    padding-left: 20px;
+    color: var(--muted);
+}
+@media (max-width: 900px) {
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+    .contact-intro {
+        position: static;
+    }
+}

@@ -1,0 +1,194 @@
+/* Services page only. */
+.services-navigation {
+    position: sticky;
+    top: 94px;
+    z-index: 20;
+    padding: 14px;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    background: rgb(var(--bg-rgb) / 0.82);
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(16px);
+}
+.services-navigation ul {
+    display: flex;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    overflow-x: auto;
+    list-style: none;
+    scrollbar-width: none;
+}
+.services-navigation ul::-webkit-scrollbar {
+    display: none;
+}
+.services-navigation a {
+    display: block;
+    padding: 10px 14px;
+    white-space: nowrap;
+    border-radius: 999px;
+    color: var(--text-soft);
+    font-size: 0.87rem;
+    font-weight: 750;
+}
+.services-navigation a:hover {
+    color: var(--text);
+    background: rgb(var(--white-rgb) / 0.06);
+}
+.service-category {
+    scroll-margin-top: 180px;
+}
+.service-category + .service-category {
+    margin-top: 72px;
+}
+.service-category-header {
+    display: grid;
+    grid-template-columns: 0.75fr 1.25fr;
+    gap: 42px;
+    margin-bottom: 28px;
+}
+.service-category-header h2 {
+    margin: 0;
+    font-size: clamp(2rem, 4vw, 3.7rem);
+    letter-spacing: -0.045em;
+    line-height: 1.04;
+}
+.service-category-header p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 1.05rem;
+}
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+.service-card {
+    min-height: 410px;
+    padding: 32px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+.service-card:hover {
+    border-color: rgb(var(--primary-rgb) / 0.3);
+    transform: translateY(-7px);
+}
+.service-number {
+    position: absolute;
+    top: 28px;
+    right: 28px;
+    color: rgb(var(--white-rgb) / 0.13);
+    font-size: 1.55rem;
+    font-weight: 900;
+}
+.service-card h3 {
+    max-width: 430px;
+    margin: 32px 0 13px;
+    font-size: 1.55rem;
+}
+.service-card > p {
+    color: var(--muted);
+}
+.service-offerings {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px 18px;
+    margin: 24px 0 0;
+    padding: 0;
+    list-style: none;
+}
+.service-offerings li {
+    position: relative;
+    padding-left: 16px;
+    color: var(--muted);
+    font-size: 0.89rem;
+}
+.service-offerings li::before {
+    position: absolute;
+    top: 0.66em;
+    left: 0;
+    width: 5px;
+    height: 5px;
+    content: "";
+    border-radius: 50%;
+    background: var(--teal);
+}
+.service-card .text-link {
+    margin-top: 22px;
+}
+.engagement-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+.engagement-card {
+    padding: 28px;
+}
+.engagement-card h3 {
+    margin: 26px 0 10px;
+}
+.engagement-card p {
+    color: var(--muted);
+}
+.faq-list {
+    display: grid;
+    gap: 12px;
+    max-width: 900px;
+    margin-inline: auto;
+}
+.faq-item {
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: rgb(var(--white-rgb) / 0.035);
+}
+.faq-question {
+    display: flex;
+    width: 100%;
+    min-height: 70px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 0 22px;
+    border: 0;
+    background: transparent;
+    text-align: left;
+    font-weight: 800;
+    cursor: pointer;
+}
+.faq-question span:last-child {
+    color: var(--teal);
+    font-size: 1.35rem;
+    transition: transform 0.25s;
+}
+.faq-question[aria-expanded="true"] span:last-child {
+    transform: rotate(45deg);
+}
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s;
+}
+.faq-answer p {
+    margin: 0;
+    padding: 0 22px 22px;
+    color: var(--muted);
+}
+@media (max-width: 900px) {
+    .service-category-header {
+        grid-template-columns: 1fr;
+    }
+    .engagement-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media (max-width: 700px) {
+    .services-grid,
+    .engagement-grid {
+        grid-template-columns: 1fr;
+    }
+    .service-offerings {
+        grid-template-columns: 1fr;
+    }
+    .services-navigation {
+        top: 82px;
+    }
+}

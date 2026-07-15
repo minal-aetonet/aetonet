@@ -1,0 +1,246 @@
+/* Shared header and navigation only. */
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    width: 100%;
+    transition: background 0.3s, border-color 0.3s;
+}
+.site-header.is-scrolled {
+    border-bottom: 1px solid rgb(var(--white-rgb) / 0.08);
+    background: rgb(var(--bg-rgb) / 0.82);
+    backdrop-filter: blur(18px);
+}
+.header-inner {
+    display: flex;
+    min-height: 82px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+.brand-logo {
+    filter: drop-shadow(0 10px 22px rgb(var(--secondary-rgb) / 0.14));
+    width: 90px;
+    height: auto;
+}
+
+.brand-text small {
+    margin-top: 5px;
+    color: var(--muted);
+    font-size: 0.67rem;
+    letter-spacing: 0.03em;
+}
+.primary-navigation {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.primary-navigation a {
+    position: relative;
+    padding: 11px 14px;
+    border-radius: 999px;
+    color: var(--text-soft);
+    font-size: 0.92rem;
+    font-weight: 700;
+    transition: color 0.2s, background 0.2s;
+}
+.primary-navigation a:hover,
+.primary-navigation a.is-active {
+    color: var(--text);
+    background: rgb(var(--white-rgb) / 0.06);
+}
+.primary-navigation .nav-button {
+    margin-left: 8px;
+    color: var(--button-text);
+    background: var(--gradient-brand);
+}
+.primary-navigation .nav-button:hover,
+.primary-navigation .nav-button.is-active {
+    color: var(--button-text);
+    background: var(--gradient-brand);
+}
+.menu-toggle {
+    display: none;
+    width: 46px;
+    height: 46px;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: rgb(var(--white-rgb) / 0.04);
+}
+.menu-toggle span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    margin: 4px auto;
+    border-radius: 999px;
+    background: var(--text);
+    transition: transform 0.25s, opacity 0.25s;
+}
+.menu-toggle[aria-expanded="true"] span:nth-child(1) {
+    transform: translateY(6px) rotate(45deg);
+}
+.menu-toggle[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+}
+.menu-toggle[aria-expanded="true"] span:nth-child(3) {
+    transform: translateY(-6px) rotate(-45deg);
+}
+.scroll-progress {
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--teal), var(--cyan), var(--violet));
+}
+@media (max-width: 900px) {
+    .menu-toggle {
+        display: block;
+    }
+    .primary-navigation {
+        position: absolute;
+        top: 70px;
+        right: 20px;
+        left: 20px;
+        display: grid;
+        padding: 16px;
+        border: 1px solid var(--line);
+        border-radius: 22px;
+        background: rgb(var(--bg-rgb) / 0.97);
+        box-shadow: var(--shadow);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-12px);
+        transition: 0.25s;
+    }
+    .primary-navigation.is-open {
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+    }
+    .primary-navigation a {
+        padding: 13px 15px;
+    }
+    .primary-navigation .nav-button {
+        margin: 4px 0 0;
+        text-align: center;
+    }
+}
+@media (max-width: 620px) {
+    .header-inner {
+        min-height: 72px;
+    }
+    .brand-text small {
+        display: none;
+    }
+}
+
+/* =========================================================
+   LOGO IMAGE SWITCHING
+   The first logo appears at the top of the page.
+   The second logo appears when the header has .is-scrolled.
+   ========================================================= */
+
+.brand-logo-wrapper {
+  position: relative;
+
+  display: block;
+
+  width: 150px;
+  height: 58px;
+
+  flex-shrink: 0;
+}
+
+.brand-logo {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+  object-position: left center;
+
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+/* Logo visible when scroll position is at the top */
+.brand-logo-top {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Scrolled logo remains hidden at the top */
+.brand-logo-scrolled {
+  opacity: 0;
+  transform: translateY(5px);
+}
+
+/* Hide the top logo after scrolling */
+.site-header.is-scrolled .brand-logo-top {
+  opacity: 0;
+  transform: translateY(-5px);
+}
+
+/* Show the alternative logo after scrolling */
+.site-header.is-scrolled .brand-logo-scrolled {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* =========================================================
+   PRIMARY NAVIGATION TEXT COLORS
+   Default state and scrolled header state.
+   ========================================================= */
+
+/* Navigation text when the page is at the top */
+.primary-navigation a {
+  color: var(--muted);
+}
+
+/* Navigation text after scrolling */
+.site-header.is-scrolled .primary-navigation a {
+  color: var(--text-soft);
+}
+
+/* Hover and active link color at the top */
+.primary-navigation a:hover,
+.primary-navigation a.is-active {
+  color: var(--brand-coral);
+}
+
+/* Hover and active link color after scrolling */
+.site-header.is-scrolled .primary-navigation a:hover,
+.site-header.is-scrolled .primary-navigation a.is-active {
+  color: var(--brand-coral-light);
+}
+
+
+/* Start Project button at the top */
+.primary-navigation .nav-button {
+  color: var(--brand-cream);
+  background: var(--brand-coral);
+}
+
+/* Start Project button after scrolling */
+.site-header.is-scrolled .primary-navigation .nav-button {
+  color: var(--brand-dark);
+  background: var(--brand-cream);
+}
+
+/* Button hover state */
+.primary-navigation .nav-button:hover,
+.primary-navigation .nav-button.is-active,
+.site-header.is-scrolled .primary-navigation .nav-button:hover,
+.site-header.is-scrolled .primary-navigation .nav-button.is-active {
+  color: var(--brand-cream);
+  background: var(--brand-coral-light);
+}

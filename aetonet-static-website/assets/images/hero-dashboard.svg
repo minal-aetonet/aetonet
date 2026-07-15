@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 640" role="img" aria-labelledby="title desc">
+  <title id="title">Digital platform dashboard illustration</title>
+  <desc id="desc">An abstract interface representing software, analytics, and growth.</desc>
+  <defs>
+    <linearGradient id="panelGradient" x1="100" y1="40" x2="720" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4a4958"/><stop offset="1" stop-color="#2d2c37"/>
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="145" y1="180" x2="650" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f15e39"/><stop offset=".5" stop-color="#f58759"/><stop offset="1" stop-color="#faf6f3"/>
+    </linearGradient>
+    <filter id="softBlur"><feGaussianBlur stdDeviation="34"/></filter>
+  </defs>
+  <circle cx="145" cy="105" r="90" fill="#f15e39" opacity=".16" filter="url(#softBlur)"/>
+  <circle cx="680" cy="510" r="120" fill="#faf6f3" opacity=".18" filter="url(#softBlur)"/>
+  <rect x="80" y="55" width="660" height="530" rx="44" fill="url(#panelGradient)" stroke="#fff" stroke-opacity=".12"/>
+  <rect x="118" y="96" width="584" height="58" rx="18" fill="#fff" fill-opacity=".05"/>
+  <circle cx="148" cy="125" r="6" fill="#f15e39"/><circle cx="171" cy="125" r="6" fill="#f58759"/><circle cx="194" cy="125" r="6" fill="#f15e39"/>
+  <rect x="118" y="184" width="205" height="335" rx="26" fill="#fff" fill-opacity=".04"/>
+  <rect x="351" y="184" width="351" height="157" rx="26" fill="#fff" fill-opacity=".055"/>
+  <rect x="351" y="369" width="164" height="150" rx="26" fill="#fff" fill-opacity=".045"/>
+  <rect x="538" y="369" width="164" height="150" rx="26" fill="#fff" fill-opacity=".045"/>
+  <path d="M157 458V310h28v148h-28Zm51 0V360h28v98h-28Zm51 0V261h28v197h-28Z" fill="url(#accentGradient)"/>
+  <path d="M397 301c34-71 74-90 113-42 36 44 82-63 143-19" fill="none" stroke="url(#accentGradient)" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="397" cy="301" r="9" fill="#f15e39"/><circle cx="510" cy="259" r="9" fill="#f58759"/><circle cx="653" cy="240" r="9" fill="#faf6f3"/>
+  <circle cx="433" cy="443" r="40" fill="none" stroke="#f58759" stroke-width="15" stroke-dasharray="145 110"/>
+  <circle cx="620" cy="443" r="40" fill="none" stroke="#faf6f3" stroke-width="15" stroke-dasharray="98 157"/>
+</svg>

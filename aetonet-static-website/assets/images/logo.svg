@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">AETONET</title>
+  <defs>
+    <linearGradient id="logoGradient" x1="8" y1="7" x2="56" y2="57" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f15e39"/><stop offset=".48" stop-color="#f58759"/><stop offset="1" stop-color="#faf6f3"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="#373644"/>
+  <path d="M13 46 28.8 17.2c1.4-2.6 5.1-2.6 6.5 0L51 46h-9.7l-3-6H25.7l-3 6H13Zm16.1-13h5.8L32 27.1 29.1 33Z" fill="url(#logoGradient)"/>
+  <circle cx="49.5" cy="15.5" r="4.5" fill="#f15e39"/>
+</svg>
